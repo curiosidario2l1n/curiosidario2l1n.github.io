@@ -1,6 +1,14 @@
 {
- "atualizado": "2026-12-02T12:00:01.109-03:00",
+ "atualizado": "2026-12-03T17:13:14.347-03:00",
  "produtos": [
+  {
+   "video": "Por que o pinheiro é a árvore de Natal oficial?",
+   "nome": "Presépio Natalino Casinha P 24x17x20 em MDF Cru Enfeite Artesanal",
+   "preco": 21,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb00bttazybzc7",
+   "link": "https://s.shopee.com.br/W8i40Ab2z",
+   "links": {}
+  },
   {
    "video": "O que impede os cabos do metrô de derreterem?",
    "nome": "Termômetro Digital G-tech Branco",
@@ -307,22 +315,6 @@
    "preco": 29.99,
    "imagem": "",
    "link": "https://s.shopee.com.br/2Vt6s8zhCp",
-   "links": {}
-  },
-  {
-   "video": "Nuvens que parecem ondas gigantes: o fenômeno Kelvin-Helmholtz",
-   "nome": "Projetor de céu estrelado astronauta",
-   "preco": 35.99,
-   "imagem": "",
-   "link": "https://s.shopee.com.br/5q9YqDs8YM",
-   "links": {}
-  },
-  {
-   "video": "Como os jogos mudaram de cartuchos para mundos em 4K?",
-   "nome": "Mini game retrô portátil com 400 jogos",
-   "preco": 54.99,
-   "imagem": "",
-   "link": "https://s.shopee.com.br/1W0Zg4DTs2",
    "links": {}
   }
  ]
