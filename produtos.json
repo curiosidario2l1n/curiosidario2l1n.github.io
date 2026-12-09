@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-08T13:03:49.347-03:00",
+ "atualizado": "2026-12-09T12:00:03.073-03:00",
  "produtos": [
+  {
+   "video": "O peso assustador das nuvens no céu",
+   "nome": "Balança de Cozinha Digital Inox 10Kg",
+   "preco": 25.99,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-mscr6o9fp1qg5b",
+   "link": "https://s.shopee.com.br/W8rLDe5j5",
+   "links": {
+    "yt": "https://s.shopee.com.br/AAJMqyq5nq",
+    "ig": "https://s.shopee.com.br/2gDLvCN71s",
+    "tt": "https://s.shopee.com.br/50bGhUEA48",
+    "kw": "https://s.shopee.com.br/W8rLDZpT1",
+    "tg": "https://s.shopee.com.br/5AugtnLyx4",
+    "site": "https://s.shopee.com.br/W8rLDe5j5"
+   }
+  },
   {
    "video": "Por que janelas de avião nunca são quadradas?",
    "nome": "Luminária LED 3D de Mesa / Luz Noturna / Presente Criativo - avião, boing, piloto, aero...",
@@ -327,14 +342,6 @@
    "preco": 0,
    "imagem": "",
    "link": "https://s.shopee.com.br/6fio4qRngc",
-   "links": {}
-  },
-  {
-   "video": "A falácia do apostador: por que você não tem mais sorte que ninguém?",
-   "nome": "Os Números Governam Sua Vida: A Influência Velada das Probabilidades e da Estatística e...",
-   "preco": 38.07,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxb-mdb4bqx2cz0u47",
-   "link": "https://s.shopee.com.br/1qdWSEaJH6",
    "links": {}
   }
  ]
