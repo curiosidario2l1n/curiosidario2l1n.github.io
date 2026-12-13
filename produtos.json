@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-12T14:30:00.581-03:00",
+ "atualizado": "2026-12-13T12:00:01.235-03:00",
  "produtos": [
+  {
+   "video": "Por que você é mais alto ao acordar?",
+   "nome": "Fita De Medição Corporal/Fita Métrica Antropométrica Corporal Com Cálculo De Imc",
+   "preco": 10,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mtjhy8ne22o027",
+   "link": "https://s.shopee.com.br/1qeLPPi6NC",
+   "links": {
+    "yt": "https://s.shopee.com.br/7KzHxW5ygt",
+    "ig": "https://s.shopee.com.br/BW7QLbf0j",
+    "tt": "https://s.shopee.com.br/8VBFLfAGag",
+    "kw": "https://s.shopee.com.br/3g5zamSfRN",
+    "tg": "https://s.shopee.com.br/115EPshDbf",
+    "site": "https://s.shopee.com.br/1qeLPPi6NC"
+   }
+  },
   {
    "video": "O que o estresse prolongado faz com seu cérebro?",
    "nome": "Butter Squishy Barra de Manteiga 13.5cm Super Macio de Apertar Brinquedo Sensorial Anti...",
@@ -355,14 +370,6 @@
    "preco": 52.42,
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
    "link": "https://s.shopee.com.br/6fitzt3pqu",
-   "links": {}
-  },
-  {
-   "video": "O segredo químico por trás do spray que repele líquidos",
-   "nome": "Spray Impermeabilizante VedaTudo 400ml/235g Dryko",
-   "preco": 23.67,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-miadbd439u6bc7",
-   "link": "https://s.shopee.com.br/6L620NnTkz",
    "links": {}
   }
  ]
