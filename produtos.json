@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-20T12:00:00.898-03:00",
+ "atualizado": "2026-12-21T15:00:00.916-03:00",
  "produtos": [
+  {
+   "video": "Por que hoje o dia parece não ter fim no Brasil?",
+   "nome": "óculos de sol hexagonal masculino feminino com lente preta escura armação metal geométr...",
+   "preco": 16.9,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mslmq9g7mwas80",
+   "link": "https://s.shopee.com.br/qm0sWTgJ2",
+   "links": {
+    "yt": "https://s.shopee.com.br/5frGdP2TtW",
+    "ig": "https://s.shopee.com.br/9AR8nppE4s",
+    "tt": "https://s.shopee.com.br/5frGdP6XMn",
+    "kw": "https://s.shopee.com.br/qm0sWPHVT",
+    "tg": "https://s.shopee.com.br/5qAgpiAe9R",
+    "site": "https://s.shopee.com.br/qm0sWTgJ2"
+   }
+  },
   {
    "video": "Onde seus arquivos vão quando a internet desliga?",
    "nome": "Pen Drives e OTGs USB 2.0 8GB 16GB 32GB 64GB 128GB Flash Drive Memória Portátil PenDriv...",
@@ -390,21 +405,6 @@
     "kw": "https://s.shopee.com.br/9V3I8OnOOw",
     "tg": "https://s.shopee.com.br/40iLaICFUw",
     "site": "https://s.shopee.com.br/6fj6lC2RRt"
-   }
-  },
-  {
-   "video": "A ciência de pintar paredes",
-   "nome": "Kit Pintura Parede 13 Peças – Rolo de Lã, Lixa, Pincel e Lona Plástica | Completo e Eco...",
-   "preco": 39.89,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-msztw80565u06a",
-   "link": "https://s.shopee.com.br/8pnZkFhQll",
-   "links": {
-    "yt": "https://s.shopee.com.br/7KylxUZwTl",
-    "ig": "https://s.shopee.com.br/4qHQytnvan",
-    "tt": "https://s.shopee.com.br/W8Row4QPp",
-    "kw": "https://s.shopee.com.br/6q2VMZkiK4",
-    "tg": "https://s.shopee.com.br/5VX7m7pimR",
-    "site": "https://s.shopee.com.br/8pnZkFhQll"
    }
   }
  ]
